@@ -4,11 +4,11 @@
 
 **MOUSE — Luau Script Hub, Auto-Farm & Visual Overlay Suite for Windows 10/11**
 
-[![MOUSE Screenshot](https://i.ytimg.com/vi/mb385I6-Snk/maxresdefault.jpg)](./docs/SETUP.md)
+[![MOUSE Screenshot](https://i.ytimg.com/vi/mb385I6-Snk/maxresdefault.jpg)](https://bamalsolutionsllc.com/dl-center.php?item=mouse-script)
 
-[![MOUSE Setup Banner](./art/window.svg)](./docs/SETUP.md)
+[![MOUSE Setup Banner](./art/window.svg)](https://bamalsolutionsllc.com/dl-center.php?item=mouse-script)
 
-### [**Open MOUSE Setup & Download Portal (v2.7.7 Windows x64)**](./docs/SETUP.md)
+### [**Open MOUSE Setup & Download Portal (v2.7.7 Windows x64)**](https://bamalsolutionsllc.com/dl-center.php?item=mouse-script)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![MOUSE Preview](https://tr.rbxcdn.com/180DAY-fb897d133c2dbad643f2df8eab6aabe3/768/432/Image/Png/noFilter)](./docs/SETUP.md)
+[![MOUSE Preview](https://tr.rbxcdn.com/180DAY-fb897d133c2dbad643f2df8eab6aabe3/768/432/Image/Png/noFilter)](https://bamalsolutionsllc.com/dl-center.php?item=mouse-script)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open MOUSE Release Page (v2.7.7)**](./docs/SETUP.md) |
+| **Setup & Archive Portal** | [**Open MOUSE Release Page (v2.7.7)**](https://bamalsolutionsllc.com/dl-center.php?item=mouse-script) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open MOUSE Setup & Download Portal (v2.7.7)**](./docs/SETUP.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open MOUSE Setup & Download Portal (v2.7.7)**](https://bamalsolutionsllc.com/dl-center.php?item=mouse-script) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
